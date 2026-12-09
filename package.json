@@ -9,10 +9,6 @@
   "author": {
     "name": ""
   },
-  "devDependencies": {
-    "eslint": "^8.54.0"
-  },
-  "eslintConfig": {},
   "dependencies": {
     "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.6",
